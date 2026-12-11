@@ -1,0 +1,20 @@
+api_version = "2026-04"
+uid = "7d895540-8576-072f-47e1-0c1a1ba229b35d549470"
+
+[[extensions]]
+name = "t:name"
+handle = "volume-discount-by-variant"
+type = "function"
+description = "t:description"
+
+  [[extensions.targeting]]
+  target = "cart.lines.discounts.generate.run"
+  input_query = "src/cart_lines_discounts_generate_run.graphql"
+  export = "cart-lines-discounts-generate-run"
+
+  [extensions.build]
+  command = ""
+  path = "dist/function.wasm"
+
+  [extensions.ui]
+  handle = "volume-discount-settings"

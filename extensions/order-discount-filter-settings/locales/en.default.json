@@ -1,0 +1,40 @@
+{
+  "name": "Order discount product filter",
+  "description": "Restrict an order discount to carts that contain specific products or collections.",
+  "loading": "Loading…",
+  "value": {
+    "heading": "Discount value",
+    "type": "Value type",
+    "percentage": "Percentage",
+    "fixedAmount": "Fixed amount",
+    "percentageLabel": "Percentage off the order",
+    "amountLabel": "Amount off the order (store currency)"
+  },
+  "condition": {
+    "heading": "Products that trigger the discount",
+    "mode": "Match rule",
+    "any": "Cart contains at least one of the selection",
+    "all": "Cart contains all of the selection",
+    "exclude": "Invert the rule (do not apply if the cart contains the selection)",
+    "addProducts": "Select products",
+    "addCollections": "Select collections",
+    "products": "Products",
+    "collections": "Collections",
+    "empty": "No products or collections selected: the discount applies to every order.",
+    "remove": "Remove",
+    "expanded": "{{count}} products resolved from the selected collections.",
+    "tooManyProducts": "The selection exceeds {{max}} products. Only the first {{max}} will be taken into account: reduce the collections or pick individual products.",
+    "note": "Collections are resolved into their products when you save. Products added to a collection afterwards are only taken into account the next time you save."
+  },
+  "minimums": {
+    "heading": "Minimum requirements",
+    "help": "Measured over the selected products only. In inverted mode they are measured over the whole cart.",
+    "subtotal": "Minimum subtotal (0 = no minimum)",
+    "quantity": "Minimum units (0 = no minimum)"
+  },
+  "errors": {
+    "value": "Enter a discount value greater than 0.",
+    "save": "The configuration could not be saved. Please try again.",
+    "discountClass": "The order discount class could not be enabled for this discount."
+  }
+}

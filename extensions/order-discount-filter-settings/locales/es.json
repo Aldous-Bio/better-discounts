@@ -1,0 +1,40 @@
+{
+  "name": "Filtro de productos para descuento de pedido",
+  "description": "Limita un descuento de pedido a los carritos que contienen productos o colecciones concretos.",
+  "loading": "Cargando…",
+  "value": {
+    "heading": "Valor del descuento",
+    "type": "Tipo de valor",
+    "percentage": "Porcentaje",
+    "fixedAmount": "Importe fijo",
+    "percentageLabel": "Porcentaje de descuento sobre el pedido",
+    "amountLabel": "Importe de descuento sobre el pedido (divisa de la tienda)"
+  },
+  "condition": {
+    "heading": "Productos que activan el descuento",
+    "mode": "Regla de coincidencia",
+    "any": "El carrito contiene al menos uno de la selección",
+    "all": "El carrito contiene todos los de la selección",
+    "exclude": "Invertir la regla (no aplicar si el carrito contiene la selección)",
+    "addProducts": "Seleccionar productos",
+    "addCollections": "Seleccionar colecciones",
+    "products": "Productos",
+    "collections": "Colecciones",
+    "empty": "Sin productos ni colecciones seleccionados: el descuento se aplica a todos los pedidos.",
+    "remove": "Quitar",
+    "expanded": "{{count}} productos resueltos de las colecciones seleccionadas.",
+    "tooManyProducts": "La selección supera los {{max}} productos. Solo se tendrán en cuenta los primeros {{max}}: reduce las colecciones o selecciona productos concretos.",
+    "note": "Las colecciones se resuelven en sus productos al guardar. Los productos que se añadan después a una colección no cuentan hasta que vuelvas a guardar."
+  },
+  "minimums": {
+    "heading": "Requisitos mínimos",
+    "help": "Se miden solo sobre los productos seleccionados. En modo invertido se miden sobre todo el carrito.",
+    "subtotal": "Subtotal mínimo (0 = sin mínimo)",
+    "quantity": "Unidades mínimas (0 = sin mínimo)"
+  },
+  "errors": {
+    "value": "Introduce un valor de descuento mayor que 0.",
+    "save": "No se ha podido guardar la configuración. Inténtalo de nuevo.",
+    "discountClass": "No se ha podido activar la clase de descuento de pedido."
+  }
+}

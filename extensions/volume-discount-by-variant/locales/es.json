@@ -1,0 +1,4 @@
+{
+  "name": "Descuento por volumen (misma referencia)",
+  "description": "Aplica un porcentaje de descuento al alcanzar una cantidad mínima del mismo SKU en el carrito"
+}

@@ -1,0 +1,32 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "22dd1acd6dde270d95bde5ede4f2628d"
+name = "Better Discounts"
+application_url = "https://shopify.dev/apps/default-app-home"
+embedded = true
+
+[build]
+automatically_update_urls_on_dev = true
+
+[webhooks]
+api_version = "2026-10"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+# read_products lo necesita la extensión de admin del descuento de pedido
+# (order-discount-filter-settings) para resolver los títulos de los productos y
+# colecciones seleccionados y expandir las colecciones en sus productos.
+scopes = "write_discounts,read_products"
+
+[auth]
+redirect_urls = [ "https://shopify.dev/apps/default-app-home/api/auth" ]
+
+# Definición del metafield propiedad de la app donde se guarda la configuración
+# de cada descuento. Sin esta declaración el admin no expone el metafield $app en
+# la página del descuento y la Function no puede ofrecerse como tipo de descuento.
+# Lo comparten todos los tipos de descuento de la app.
+[discount.metafields.app.function-configuration]
+type = "json"
+name = "Function configuration"
+access.admin = "merchant_read_write"
+access.storefront = "none"

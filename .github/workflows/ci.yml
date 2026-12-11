@@ -1,0 +1,22 @@
+name: CI
+
+# Ejecuta los tests de las Functions en cada push a main y en cada pull request.
+# No despliega nada: el deploy se hace a mano con `npm run deploy`.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      # Los tipos de la Function de volumen (generated/) no se versionan.
+      - run: npm run typegen --workspace=volume-discount-by-variant
+      - run: npm test

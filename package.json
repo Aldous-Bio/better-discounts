@@ -1,0 +1,30 @@
+{
+  "name": "better-discounts",
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "private": true,
+  "author": "sergi",
+  "workspaces": [
+    "extensions/*",
+    "shared/*"
+  ],
+  "scripts": {
+    "shopify": "shopify",
+    "dev": "shopify app dev",
+    "build": "shopify app build",
+    "info": "shopify app info",
+    "generate": "shopify app generate",
+    "deploy": "shopify app deploy",
+    "test": "npm run test --workspace=order-discount-filter --workspace=volume-discount-by-variant"
+  },
+  "dependencies": {
+    "@shopify/app": "^3",
+    "@shopify/cli": "^3"
+  },
+  "trustedDependencies": [
+    "@shopify/plugin-cloudflare"
+  ],
+  "engines": {
+    "node": "^22.20.0 || >=24.5.0"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Volume discount (same reference)",
+  "description": "Apply a percentage discount once a minimum quantity of the same SKU is reached in the cart"
+}

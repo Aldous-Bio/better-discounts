@@ -1,0 +1,7 @@
+{
+  "name": "Descuento por volumen por referencia",
+  "description": "Configura el descuento por volumen según la coincidencia de referencia (SKU)",
+  "title": "Ajustes del descuento por volumen",
+  "minQuantity": "Cantidad mínima (mismo SKU)",
+  "percentage": "Porcentaje de descuento"
+}

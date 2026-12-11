@@ -1,0 +1,7 @@
+{
+  "name": "Volume Discount by Reference",
+  "description": "Configure the volume discount by matching SKU reference",
+  "title": "Volume discount settings",
+  "minQuantity": "Minimum quantity (same SKU)",
+  "percentage": "Percentage off"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Filtro de productos para descuento de pedido",
+  "description": "Aplica un descuento de pedido solo si el carrito contiene (o no contiene) los productos o colecciones seleccionados."
+}

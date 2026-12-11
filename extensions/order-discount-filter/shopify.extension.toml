@@ -1,0 +1,27 @@
+api_version = "2026-04"
+uid = "2c59eb71-7c82-60e3-965d-f280ec935858e5b68059"
+
+[[extensions]]
+name = "t:name"
+handle = "order-discount-filter"
+type = "function"
+description = "t:description"
+
+  [[extensions.targeting]]
+  target = "cart.lines.discounts.generate.run"
+  input_query = "src/cart_lines_discounts_generate_run.graphql"
+  export = "cart-lines-discounts-generate-run"
+
+  [extensions.build]
+  command = ""
+  path = "dist/function.wasm"
+
+  # Enlaza la pantalla de configuración (extensión de admin) con esta function.
+  [extensions.ui]
+  handle = "order-discount-filter-settings"
+
+  # DIAGNOSTICO: bloque desactivado temporalmente. Inyecta las claves del
+  # metafield JSON como variables de la input query (collectionIds -> $collectionIds).
+  # [extensions.input.variables]
+  # namespace = "$app"
+  # key = "function-configuration"

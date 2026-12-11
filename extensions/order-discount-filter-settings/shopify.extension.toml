@@ -1,0 +1,18 @@
+api_version = "2026-01"
+uid = "d1966a42-0761-aa70-3d12-d38329bc9ef5d66e25f3"
+
+[[extensions]]
+# El nombre visible para el comerciante se traduce en locales/*.json
+name = "t:name"
+description = "t:description"
+handle = "order-discount-filter-settings"
+type = "ui_extension"
+
+  [[extensions.targeting]]
+  module = "./src/DiscountFunctionSettings.jsx"
+  target = "admin.discount-details.function-settings.render"
+
+  # Metafield donde se guarda la configuración que lee la function.
+  [[extensions.metafields]]
+  namespace = "$app"
+  key = "function-configuration"

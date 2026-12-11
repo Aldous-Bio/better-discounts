@@ -1,0 +1,4 @@
+{
+  "name": "Order discount product filter",
+  "description": "Applies an order discount only when the cart contains (or does not contain) the selected products or collections."
+}
